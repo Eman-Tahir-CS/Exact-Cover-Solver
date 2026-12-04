@@ -12,7 +12,7 @@ using namespace std;
 // Manages all PuzzleRecord objects, owns their memory, and handles file save/load
 class PuzzleManager {
 private:
-    PuzzleRecord** records;
+    PuzzleRecord** records; 
     int count;
     int capacity;
     HashTable table;
