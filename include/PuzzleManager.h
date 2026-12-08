@@ -7,6 +7,7 @@
 #include "PuzzleRecord.h"
 #include "HashTable.h"
 
+
 using namespace std;
 
 // Manages all PuzzleRecord objects, owns their memory, and handles file save/load

@@ -5,6 +5,10 @@
 #include <string>
 #include <ctime>
 #include "PuzzleManager.h"
+#include "SudokuBoard.h"
+#include "NQueensBoard.h"
+#include "BacktrackSolver.h"
+#include "ExactCoverModel.h"
 
 using namespace std;
 
