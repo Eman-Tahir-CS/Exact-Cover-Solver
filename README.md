@@ -249,7 +249,7 @@ https://github.com/Eman-Tahir-CS/Exact-Cover-Solver
 
          Video Links of all members:
 
-Eman Tahir:
+Eman Tahir: https://drive.google.com/file/d/1JAFDs9_2rKBmSK_190mXlv5Rsvqx-dAI/view?usp=sharing
 
 Faraz Ayaz Khan: https://drive.google.com/file/d/1q2QwEPgQXQ5BeSGXwu2pfDF3b5nFd5g_/view?usp=sharing
 
